@@ -4,6 +4,7 @@ import { leadForms } from "./forms.ts";
 import { DIGITAL_ADS_FORM } from "./digital-ads-2023.ts";
 import { ZATCA_PHASE_2_FORM } from "./zatca-phase-2.ts";
 import { VOM_PAY_FORM, isKnownPayError, readPayError } from "./vom-pay.ts";
+import { ACCOUNTING_OUTREACH_FORM } from "./accounting-outreach-2027.ts";
 
 const schema = leadForms[DIGITAL_ADS_FORM].schema;
 const issues = (data: unknown) => {
@@ -78,4 +79,27 @@ test("the failure page reads the app's code and nothing else", () => {
   assert.equal(isKnownPayError("3"), true);
   assert.equal(isKnownPayError("9"), false);
   assert.equal(isKnownPayError(null), false);
+});
+
+const outreach = leadForms[ACCOUNTING_OUTREACH_FORM].schema;
+const outreachIssues = (data: unknown) => {
+  const result = outreach.safeParse(data);
+  return result.success ? [] : result.error.issues.map((issue) => issue.path.join("."));
+};
+
+test("the 2027 outreach form needs a name, a Saudi mobile, a kind of business and consent", () => {
+  const result = outreach.safeParse({ name: "سارة", phone: "+966 51 234 5678", payload: { sector: "مطاعم ومقاهي", consent: "yes" } });
+  assert.ok(result.success);
+  assert.deepEqual(result.data, { name: "سارة", phone: "0512345678", payload: { sector: "مطاعم ومقاهي", consent: "yes" } });
+  assert.deepEqual(outreachIssues({ name: "سارة", phone: "0512345678" }), ["payload"]);
+  assert.deepEqual(outreachIssues({ name: "سارة", phone: "0512345678", payload: { consent: "yes" } }), ["payload.sector"]);
+  assert.deepEqual(outreachIssues({ name: "سارة", phone: "0512345678", payload: { sector: "قطاع غير موجود", consent: "yes" } }), ["payload.sector"]);
+  assert.deepEqual(outreachIssues({ name: "سارة", phone: "0512345678", payload: { sector: "مطاعم ومقاهي" } }), ["payload.consent"]);
+  assert.deepEqual(outreachIssues({ name: "سارة", phone: "0412345678", payload: { sector: "مطاعم ومقاهي", consent: "yes" } }), ["phone"]);
+});
+
+test("the 2027 outreach form keeps a company name and drops an email it never asks for", () => {
+  const result = outreach.safeParse({ name: "سارة", phone: "0512345678", company: "مقهى سارة", email: "sara@example.com", payload: { sector: "مطاعم ومقاهي", consent: "yes" } });
+  assert.ok(result.success);
+  assert.deepEqual(result.data, { name: "سارة", phone: "0512345678", company: "مقهى سارة", payload: { sector: "مطاعم ومقاهي", consent: "yes" } });
 });

@@ -234,6 +234,581 @@
     "variants": [],
     "hash": "2532c2f5e6f45689"
   },
+  "/campaigns/2027-accounting-outreach/business.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/business.webp",
+    "width": 1200,
+    "height": 1200,
+    "bytes": 98242,
+    "sourceBytes": 133350,
+    "variants": [
+      {
+        "width": 640,
+        "height": 640,
+        "src": "/images/optimized/campaigns/2027-accounting-outreach/business-640w.webp",
+        "bytes": 41766
+      }
+    ],
+    "hash": "6e1d3809649d9a0e"
+  },
+  "/campaigns/2027-accounting-outreach/customers/66-cups.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/66-cups.webp",
+    "width": 80,
+    "height": 115,
+    "bytes": 888,
+    "sourceBytes": 816,
+    "variants": [],
+    "hash": "ceace59cfadc37ba"
+  },
+  "/campaigns/2027-accounting-outreach/customers/abajur.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/abajur.webp",
+    "width": 132,
+    "height": 39,
+    "bytes": 1100,
+    "sourceBytes": 1596,
+    "variants": [],
+    "hash": "704e2fcaa28789f9"
+  },
+  "/campaigns/2027-accounting-outreach/customers/abdulaziz-bin-fahd-v2.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/abdulaziz-bin-fahd-v2.webp",
+    "width": 192,
+    "height": 192,
+    "bytes": 6786,
+    "sourceBytes": 11116,
+    "variants": [],
+    "hash": "15f1104685af81a4"
+  },
+  "/campaigns/2027-accounting-outreach/customers/abdullah-alshibl.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/abdullah-alshibl.webp",
+    "width": 192,
+    "height": 192,
+    "bytes": 6678,
+    "sourceBytes": 10664,
+    "variants": [],
+    "hash": "96682c7e8ead2f95"
+  },
+  "/campaigns/2027-accounting-outreach/customers/al-sucre.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/al-sucre.webp",
+    "width": 97,
+    "height": 115,
+    "bytes": 2340,
+    "sourceBytes": 2208,
+    "variants": [],
+    "hash": "0c0fbbf31daf83a4"
+  },
+  "/campaigns/2027-accounting-outreach/customers/al-suraihi.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/al-suraihi.webp",
+    "width": 81,
+    "height": 64,
+    "bytes": 1408,
+    "sourceBytes": 2140,
+    "variants": [],
+    "hash": "7348182a58f7b953"
+  },
+  "/campaigns/2027-accounting-outreach/customers/arkan-al-tasmeem.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/arkan-al-tasmeem.webp",
+    "width": 70,
+    "height": 74,
+    "bytes": 854,
+    "sourceBytes": 1346,
+    "variants": [],
+    "hash": "4c6e51a03c0587f1"
+  },
+  "/campaigns/2027-accounting-outreach/customers/atmosphere.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/atmosphere.webp",
+    "width": 236,
+    "height": 41,
+    "bytes": 1494,
+    "sourceBytes": 1486,
+    "variants": [],
+    "hash": "fbfef4f07fefb7b1"
+  },
+  "/campaigns/2027-accounting-outreach/customers/body-soul-mind.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/body-soul-mind.webp",
+    "width": 76,
+    "height": 68,
+    "bytes": 1176,
+    "sourceBytes": 1762,
+    "variants": [],
+    "hash": "e583bc012b9d1aa6"
+  },
+  "/campaigns/2027-accounting-outreach/customers/bytc.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/bytc.webp",
+    "width": 56,
+    "height": 93,
+    "bytes": 1210,
+    "sourceBytes": 1768,
+    "variants": [],
+    "hash": "0ca4333bcf55eb1a"
+  },
+  "/campaigns/2027-accounting-outreach/customers/cazzela.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/cazzela.webp",
+    "width": 63,
+    "height": 83,
+    "bytes": 1036,
+    "sourceBytes": 1544,
+    "variants": [],
+    "hash": "2d1b354b2f00a146"
+  },
+  "/campaigns/2027-accounting-outreach/customers/daisy-day-care.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/daisy-day-care.webp",
+    "width": 192,
+    "height": 192,
+    "bytes": 2406,
+    "sourceBytes": 3962,
+    "variants": [],
+    "hash": "63c46be9709a6ce6"
+  },
+  "/campaigns/2027-accounting-outreach/customers/falafel-hand.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/falafel-hand.webp",
+    "width": 88,
+    "height": 115,
+    "bytes": 1546,
+    "sourceBytes": 1426,
+    "variants": [],
+    "hash": "e838ed820dddd10e"
+  },
+  "/campaigns/2027-accounting-outreach/customers/framboise-olive.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/framboise-olive.webp",
+    "width": 218,
+    "height": 24,
+    "bytes": 1508,
+    "sourceBytes": 2154,
+    "variants": [],
+    "hash": "661df062c68a1b44"
+  },
+  "/campaigns/2027-accounting-outreach/customers/ganat-alshawerma.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/ganat-alshawerma.webp",
+    "width": 145,
+    "height": 36,
+    "bytes": 1254,
+    "sourceBytes": 1936,
+    "variants": [],
+    "hash": "c28eaebfbd5bbc2b"
+  },
+  "/campaigns/2027-accounting-outreach/customers/green-fork.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/green-fork.webp",
+    "width": 113,
+    "height": 46,
+    "bytes": 1284,
+    "sourceBytes": 1862,
+    "variants": [],
+    "hash": "348f1db78829b591"
+  },
+  "/campaigns/2027-accounting-outreach/customers/hala-padel.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/hala-padel.webp",
+    "width": 176,
+    "height": 115,
+    "bytes": 1626,
+    "sourceBytes": 1550,
+    "variants": [],
+    "hash": "126f025b87d340d4"
+  },
+  "/campaigns/2027-accounting-outreach/customers/khat-altashyeed.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/khat-altashyeed.webp",
+    "width": 93,
+    "height": 56,
+    "bytes": 1486,
+    "sourceBytes": 2116,
+    "variants": [],
+    "hash": "19a7bfaf6284b2a8"
+  },
+  "/campaigns/2027-accounting-outreach/customers/khubza-shawarma.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/khubza-shawarma.webp",
+    "width": 112,
+    "height": 115,
+    "bytes": 1996,
+    "sourceBytes": 1862,
+    "variants": [],
+    "hash": "11a6f390bf840152"
+  },
+  "/campaigns/2027-accounting-outreach/customers/koy.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/koy.webp",
+    "width": 111,
+    "height": 47,
+    "bytes": 1510,
+    "sourceBytes": 2088,
+    "variants": [],
+    "hash": "eb2f9e985c7b4aa6"
+  },
+  "/campaigns/2027-accounting-outreach/customers/l-monogram.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/l-monogram.webp",
+    "width": 57,
+    "height": 92,
+    "bytes": 484,
+    "sourceBytes": 828,
+    "variants": [],
+    "hash": "d1820ae1521e9286"
+  },
+  "/campaigns/2027-accounting-outreach/customers/laof.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/laof.webp",
+    "width": 79,
+    "height": 66,
+    "bytes": 1072,
+    "sourceBytes": 1734,
+    "variants": [],
+    "hash": "02ec60bc40136d86"
+  },
+  "/campaigns/2027-accounting-outreach/customers/lucy.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/lucy.webp",
+    "width": 108,
+    "height": 48,
+    "bytes": 680,
+    "sourceBytes": 1098,
+    "variants": [],
+    "hash": "1ccb08d6447fc6ae"
+  },
+  "/campaigns/2027-accounting-outreach/customers/mada-hr.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/mada-hr.webp",
+    "width": 138,
+    "height": 37,
+    "bytes": 1462,
+    "sourceBytes": 2090,
+    "variants": [],
+    "hash": "8831c582a9153bcb"
+  },
+  "/campaigns/2027-accounting-outreach/customers/meatful.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/meatful.webp",
+    "width": 95,
+    "height": 54,
+    "bytes": 1034,
+    "sourceBytes": 1732,
+    "variants": [],
+    "hash": "67b18966330412be"
+  },
+  "/campaigns/2027-accounting-outreach/customers/midway.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/midway.webp",
+    "width": 136,
+    "height": 38,
+    "bytes": 1254,
+    "sourceBytes": 1810,
+    "variants": [],
+    "hash": "b6400549c5da2124"
+  },
+  "/campaigns/2027-accounting-outreach/customers/mieyar.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/mieyar.webp",
+    "width": 104,
+    "height": 50,
+    "bytes": 986,
+    "sourceBytes": 1480,
+    "variants": [],
+    "hash": "af850442d33e477f"
+  },
+  "/campaigns/2027-accounting-outreach/customers/move-it.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/move-it.webp",
+    "width": 160,
+    "height": 32,
+    "bytes": 1128,
+    "sourceBytes": 1870,
+    "variants": [],
+    "hash": "a4256872c305eaa2"
+  },
+  "/campaigns/2027-accounting-outreach/customers/music-house.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/music-house.webp",
+    "width": 103,
+    "height": 50,
+    "bytes": 1776,
+    "sourceBytes": 2416,
+    "variants": [],
+    "hash": "4d80bbde6083e296"
+  },
+  "/campaigns/2027-accounting-outreach/customers/musk-sea.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/musk-sea.webp",
+    "width": 72,
+    "height": 66,
+    "bytes": 1414,
+    "sourceBytes": 2076,
+    "variants": [],
+    "hash": "6784737e6bef189a"
+  },
+  "/campaigns/2027-accounting-outreach/customers/nawafeth.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/nawafeth.webp",
+    "width": 75,
+    "height": 69,
+    "bytes": 986,
+    "sourceBytes": 1516,
+    "variants": [],
+    "hash": "c7bbf47f670dc5f0"
+  },
+  "/campaigns/2027-accounting-outreach/customers/okawa.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/okawa.webp",
+    "width": 99,
+    "height": 52,
+    "bytes": 1436,
+    "sourceBytes": 2022,
+    "variants": [],
+    "hash": "85745dec4d13b6b8"
+  },
+  "/campaigns/2027-accounting-outreach/customers/order.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/order.webp",
+    "width": 110,
+    "height": 47,
+    "bytes": 1126,
+    "sourceBytes": 1714,
+    "variants": [],
+    "hash": "fc22a368189a2dab"
+  },
+  "/campaigns/2027-accounting-outreach/customers/ozzy-cafe.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/ozzy-cafe.webp",
+    "width": 78,
+    "height": 54,
+    "bytes": 1632,
+    "sourceBytes": 2270,
+    "variants": [],
+    "hash": "a0ec3e0cdc850847"
+  },
+  "/campaigns/2027-accounting-outreach/customers/poem.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/poem.webp",
+    "width": 147,
+    "height": 35,
+    "bytes": 926,
+    "sourceBytes": 1406,
+    "variants": [],
+    "hash": "7c40fb62a7a9352b"
+  },
+  "/campaigns/2027-accounting-outreach/customers/refd.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/refd.webp",
+    "width": 173,
+    "height": 92,
+    "bytes": 2732,
+    "sourceBytes": 4848,
+    "variants": [],
+    "hash": "56a3cde89dd4feff"
+  },
+  "/campaigns/2027-accounting-outreach/customers/rubys.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/rubys.webp",
+    "width": 121,
+    "height": 43,
+    "bytes": 1320,
+    "sourceBytes": 2002,
+    "variants": [],
+    "hash": "942dc2bd8edc2309"
+  },
+  "/campaigns/2027-accounting-outreach/customers/sette.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/sette.webp",
+    "width": 128,
+    "height": 41,
+    "bytes": 1144,
+    "sourceBytes": 1846,
+    "variants": [],
+    "hash": "be334b0644b7ea3c"
+  },
+  "/campaigns/2027-accounting-outreach/customers/shawarma-and-sauce.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/shawarma-and-sauce.webp",
+    "width": 80,
+    "height": 65,
+    "bytes": 1344,
+    "sourceBytes": 1950,
+    "variants": [],
+    "hash": "fa7d160a4989449a"
+  },
+  "/campaigns/2027-accounting-outreach/customers/shawarma-shuaib.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/shawarma-shuaib.webp",
+    "width": 62,
+    "height": 83,
+    "bytes": 1420,
+    "sourceBytes": 2144,
+    "variants": [],
+    "hash": "f279490e8aad6bd4"
+  },
+  "/campaigns/2027-accounting-outreach/customers/sikka-8.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/sikka-8.webp",
+    "width": 79,
+    "height": 65,
+    "bytes": 1438,
+    "sourceBytes": 2064,
+    "variants": [],
+    "hash": "297097d999b4dd7b"
+  },
+  "/campaigns/2027-accounting-outreach/customers/sorour.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/sorour.webp",
+    "width": 119,
+    "height": 44,
+    "bytes": 1270,
+    "sourceBytes": 1988,
+    "variants": [],
+    "hash": "ab327489f066f5cd"
+  },
+  "/campaigns/2027-accounting-outreach/customers/tamheed.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/tamheed.webp",
+    "width": 192,
+    "height": 192,
+    "bytes": 3618,
+    "sourceBytes": 5392,
+    "variants": [],
+    "hash": "55b1ecb69077dd1d"
+  },
+  "/campaigns/2027-accounting-outreach/customers/thalay.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/thalay.webp",
+    "width": 84,
+    "height": 62,
+    "bytes": 588,
+    "sourceBytes": 1016,
+    "variants": [],
+    "hash": "d529d285de705415"
+  },
+  "/campaigns/2027-accounting-outreach/customers/the-stage.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/the-stage.webp",
+    "width": 65,
+    "height": 80,
+    "bytes": 1492,
+    "sourceBytes": 2270,
+    "variants": [],
+    "hash": "3d6095a55b4e48c6"
+  },
+  "/campaigns/2027-accounting-outreach/customers/time-entertainment.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/time-entertainment.webp",
+    "width": 83,
+    "height": 62,
+    "bytes": 1180,
+    "sourceBytes": 1842,
+    "variants": [],
+    "hash": "5c17a75177601dd8"
+  },
+  "/campaigns/2027-accounting-outreach/customers/time-events.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/time-events.webp",
+    "width": 180,
+    "height": 86,
+    "bytes": 1412,
+    "sourceBytes": 2250,
+    "variants": [],
+    "hash": "d5250190955d9ac8"
+  },
+  "/campaigns/2027-accounting-outreach/customers/uncle-khalil.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/uncle-khalil.webp",
+    "width": 72,
+    "height": 72,
+    "bytes": 2250,
+    "sourceBytes": 3128,
+    "variants": [],
+    "hash": "7a40cb8277a075c6"
+  },
+  "/campaigns/2027-accounting-outreach/customers/usool-alruz.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/usool-alruz.webp",
+    "width": 162,
+    "height": 32,
+    "bytes": 1308,
+    "sourceBytes": 1836,
+    "variants": [],
+    "hash": "97c9b493009c3e19"
+  },
+  "/campaigns/2027-accounting-outreach/customers/uvas.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/uvas.webp",
+    "width": 58,
+    "height": 89,
+    "bytes": 1086,
+    "sourceBytes": 1638,
+    "variants": [],
+    "hash": "3a82742c270cfbea"
+  },
+  "/campaigns/2027-accounting-outreach/customers/wahed-kofta.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/wahed-kofta.webp",
+    "width": 135,
+    "height": 38,
+    "bytes": 1168,
+    "sourceBytes": 1806,
+    "variants": [],
+    "hash": "08b96b762d44cd3d"
+  },
+  "/campaigns/2027-accounting-outreach/customers/wakad-aljazeera.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/wakad-aljazeera.webp",
+    "width": 79,
+    "height": 59,
+    "bytes": 1582,
+    "sourceBytes": 2268,
+    "variants": [],
+    "hash": "78b326e030f4bbb0"
+  },
+  "/campaigns/2027-accounting-outreach/customers/world-gate.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/customers/world-gate.webp",
+    "width": 106,
+    "height": 49,
+    "bytes": 1338,
+    "sourceBytes": 1992,
+    "variants": [],
+    "hash": "52af69820be9c36e"
+  },
+  "/campaigns/2027-accounting-outreach/meeting-vom-calendly.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/meeting-vom-calendly.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 76332,
+    "sourceBytes": 112658,
+    "variants": [
+      {
+        "width": 640,
+        "height": 427,
+        "src": "/images/optimized/campaigns/2027-accounting-outreach/meeting-vom-calendly-640w.webp",
+        "bytes": 32718
+      }
+    ],
+    "hash": "5fcc6721c34a898c"
+  },
+  "/campaigns/2027-accounting-outreach/merchant.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/merchant.webp",
+    "width": 1280,
+    "height": 1020,
+    "bytes": 91662,
+    "sourceBytes": 117334,
+    "variants": [
+      {
+        "width": 640,
+        "height": 510,
+        "src": "/images/optimized/campaigns/2027-accounting-outreach/merchant-640w.webp",
+        "bytes": 36746
+      }
+    ],
+    "hash": "40e20d5adbc2c297"
+  },
+  "/campaigns/2027-accounting-outreach/visit-qualityzer.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/visit-qualityzer.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 13364,
+    "sourceBytes": 15530,
+    "variants": [
+      {
+        "width": 640,
+        "height": 360,
+        "src": "/images/optimized/campaigns/2027-accounting-outreach/visit-qualityzer-640w.webp",
+        "bytes": 7466
+      }
+    ],
+    "hash": "c36c19b3ed531fd0"
+  },
+  "/campaigns/2027-accounting-outreach/visit-refd.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/visit-refd.webp",
+    "width": 76,
+    "height": 43,
+    "bytes": 454,
+    "sourceBytes": 9836,
+    "variants": [],
+    "hash": "954e08f9ac458db6"
+  },
+  "/campaigns/2027-accounting-outreach/visit-tamheed.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/visit-tamheed.webp",
+    "width": 76,
+    "height": 43,
+    "bytes": 652,
+    "sourceBytes": 19398,
+    "variants": [],
+    "hash": "7b0a0eabe36b9ae9"
+  },
+  "/campaigns/2027-accounting-outreach/vom-signature-white.webp": {
+    "src": "/images/optimized/campaigns/2027-accounting-outreach/vom-signature-white.webp",
+    "width": 1300,
+    "height": 449,
+    "bytes": 9032,
+    "sourceBytes": 9028,
+    "variants": [
+      {
+        "width": 640,
+        "height": 221,
+        "src": "/images/optimized/campaigns/2027-accounting-outreach/vom-signature-white-640w.webp",
+        "bytes": 5090
+      }
+    ],
+    "hash": "a9243f06a16713fd"
+  },
   "/campaigns/digital-ads-2023/avatar-23.webp": {
     "src": "/images/optimized/campaigns/digital-ads-2023/avatar-23.webp",
     "width": 112,

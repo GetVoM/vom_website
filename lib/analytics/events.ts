@@ -46,6 +46,22 @@ export interface AnalyticsEvents {
   lead_recorded: { form: string; locale: string; page_path?: string } & Record<string, string | undefined>;
   lead_rejected: { form: string; reason: string };
 
+  // The 2027 accounting outreach campaign page: every step towards its form.
+  /** A link that brings the visitor to the form; `location` says which section it sits in. */
+  lead_cta_clicked: Placed;
+  /** A section crossed the middle of the screen, once per visit; `seconds` since the page opened. */
+  campaign_section_viewed: { campaign: string; section: string; seconds: number };
+  /** A field was left filled in, once per field. The field's name only, never what was typed. */
+  lead_form_field_completed: { form: string; locale: Locale; field: string };
+  lead_form_consent_changed: { form: string; locale: Locale; checked: boolean };
+  lead_form_submit_clicked: { form: string; locale: Locale };
+  /** The visitor left with the form started and not sent: which fields were filled, and after how long. */
+  lead_form_abandoned: { form: string; locale: Locale; fields: string[]; seconds: number };
+  lead_form_reset_clicked: { form: string; locale: Locale };
+  lead_form_terms_clicked: Placed;
+  logo_motion_toggled: { paused: boolean };
+  video_summary_finished: { clips: number };
+
   // Pricing.
   pricing_billing_period_changed: Placed & { period: string };
   pricing_plan_cta_clicked: Placed & { plan: string };

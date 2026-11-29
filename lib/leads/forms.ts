@@ -3,6 +3,7 @@ import { normaliseSaudiMobile } from "./phone.ts";
 import { DIGITAL_ADS_FORM, sectors } from "./digital-ads-2023.ts";
 import { ZATCA_PHASE_2_FORM } from "./zatca-phase-2.ts";
 import { VOM_PAY_FORM } from "./vom-pay.ts";
+import { ACCOUNTING_OUTREACH_FORM, activities } from "./accounting-outreach-2027.ts";
 
 /**
  * The forms that may save a lead, and what each one accepts. A form that is not
@@ -71,6 +72,22 @@ export const leadForms = {
       email: z.email().max(320).optional(),
     }),
     unused: ["company", "message"],
+  },
+  /**
+   * The 2027 accounting outreach campaign page (owner, 2026-11-29): name, mobile
+   * and kind of business are required, the company name is optional, and the
+   * lead must have agreed to the terms and to being contacted; that agreement is
+   * saved with it.
+   */
+  [ACCOUNTING_OUTREACH_FORM]: {
+    schema: z.object({
+      name: text(200).min(2),
+      phone: saudiMobile,
+      company: text(200).optional(),
+      payload: z.object({ sector: z.enum(activities), consent: z.literal("yes") }),
+    }),
+    payloadFields: { sector: "نوع النشاط", consent: "الموافقة" },
+    unused: ["email", "message"],
   },
 } satisfies Record<string, LeadFormDefinition>;
 

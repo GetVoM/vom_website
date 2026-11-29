@@ -120,6 +120,8 @@ export async function recordLead(form: string, data: unknown, context: LeadConte
     form,
     locale: context.locale ?? "unknown",
     page_path: row.page_path ?? undefined,
+    // A choice from the form's own list, never free text.
+    sector: typeof payload.sector === "string" ? payload.sector : undefined,
     ...row.utm,
   });
   await flushPostHogLogs();

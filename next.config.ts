@@ -20,7 +20,7 @@ import createMDX from "@next/mdx";
 const adminPath = (process.env.ADMIN_PATH ?? "").trim().replace(/^\/+|\/+$/g, "");
 const ADMIN_SEGMENT = /^[a-z0-9][a-z0-9-]{1,62}$/.test(adminPath) ? adminPath : "admin";
 
-const ARABIC_PATH = `/:path((?!en(?:/|$)|ar(?:/|$)|api(?:/|$)|admin(?:/|$)|${ADMIN_SEGMENT}(?:/|$)|digital-ads-2023-landing-page(?:/|$)|_next(?:/|$)|.*\\..*).*)`;
+const ARABIC_PATH = `/:path((?!en(?:/|$)|ar(?:/|$)|api(?:/|$)|admin(?:/|$)|${ADMIN_SEGMENT}(?:/|$)|digital-ads-2023-landing-page(?:/|$)|2027-accounting-outreach(?:/|$)|_next(?:/|$)|.*\\..*).*)`;
 
 /**
  * A static Content-Security-Policy: no nonces, because a nonce would make every

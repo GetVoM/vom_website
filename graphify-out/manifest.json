@@ -924,9 +924,9 @@
     "semantic_hash": "8df447acccbfdd6be47b2e6afa583fac"
   },
   "lib/analytics/events.ts": {
-    "mtime": 1795440723.7015712,
-    "seen": 1795442395.6004639,
-    "ast_hash": "7e5d72ec0834ec2ef92dd8c42438a8d7",
+    "mtime": 1795986110.8533363,
+    "seen": 1795986743.953737,
+    "ast_hash": "e22523ac3b403c8d0305b48c2c180e7c",
     "semantic_hash": ""
   },
   "lib/analytics/server.ts": {
@@ -1260,16 +1260,16 @@
     "semantic_hash": "91b97c9c63d0a812be0a404a483a3f50"
   },
   "lib/leads/forms.test.ts": {
-    "mtime": 1794493679.5165098,
-    "seen": 1795088369.350846,
-    "ast_hash": "c7c533df37401e781d18fda25e187522",
-    "semantic_hash": "c7c533df37401e781d18fda25e187522"
+    "mtime": 1795986110.8524408,
+    "seen": 1795986743.957043,
+    "ast_hash": "d3fd40b81fce4379532716315d287975",
+    "semantic_hash": ""
   },
   "lib/leads/forms.ts": {
-    "mtime": 1794493679.0392473,
-    "seen": 1795088369.350846,
-    "ast_hash": "128eb0b07ea2ba8503d3ea6017331b54",
-    "semantic_hash": "128eb0b07ea2ba8503d3ea6017331b54"
+    "mtime": 1795986110.8523016,
+    "seen": 1795986743.957044,
+    "ast_hash": "5c5561190c593897e2d4c18e436bbf50",
+    "semantic_hash": ""
   },
   "lib/leads/phone.test.ts": {
     "mtime": 1794486221.8738647,
@@ -1284,10 +1284,10 @@
     "semantic_hash": "11657bb2e180321d25e81237a61f1c2c"
   },
   "lib/leads/record.ts": {
-    "mtime": 1794928287.7072556,
-    "seen": 1795088369.350848,
-    "ast_hash": "60b4cb4177e723c738d60f3243d4016d",
-    "semantic_hash": "60b4cb4177e723c738d60f3243d4016d"
+    "mtime": 1795986252.9389815,
+    "seen": 1795986743.957101,
+    "ast_hash": "8882d038f130fba12cc689161477e627",
+    "semantic_hash": ""
   },
   "lib/leads/submit-lead.ts": {
     "mtime": 1795086881.9143748,
@@ -1398,9 +1398,9 @@
     "semantic_hash": "c838bc1148bcf0d9fccf55779c7d3e06"
   },
   "next.config.ts": {
-    "mtime": 1795619827.3505154,
-    "seen": 1795621050.6371279,
-    "ast_hash": "e9a07491264892ff3642ea20196db1a3",
+    "mtime": 1795986110.8528988,
+    "seen": 1795986743.957601,
+    "ast_hash": "c7158f576fa176a0de4a78025501b424",
     "semantic_hash": ""
   },
   "package.json": {
@@ -1938,9 +1938,9 @@
     "semantic_hash": ""
   },
   "lib/images/manifest.json": {
-    "mtime": 1795620451.996037,
-    "seen": 1795621050.6364741,
-    "ast_hash": "444cc4d4fac78cb8a8f4b3f0d0234758",
+    "mtime": 1795986259.7201412,
+    "seen": 1795986743.956922,
+    "ast_hash": "d4652431b912245d3b038e725f9920a4",
     "semantic_hash": ""
   },
   "lib/images/media-manifest.json": {
@@ -1950,9 +1950,9 @@
     "semantic_hash": ""
   },
   "scripts/image-widths.json": {
-    "mtime": 1795618787.8236678,
-    "seen": 1795621050.6372259,
-    "ast_hash": "99f23e514601823c07bfa6c4cc976147",
+    "mtime": 1795986252.9388177,
+    "seen": 1795986743.957747,
+    "ast_hash": "9009599de3d9e013673059a1505f4cf5",
     "semantic_hash": ""
   },
   "scripts/optimize-images.mjs": {
@@ -1965,6 +1965,72 @@
     "mtime": 1795619047.2214854,
     "seen": 1795621050.6374102,
     "ast_hash": "77dd2bd79f1535870c9d4e3d29d2e95d",
+    "semantic_hash": ""
+  },
+  "app/(campaigns)/2027-accounting-outreach/page.tsx": {
+    "mtime": 1795986239.5412009,
+    "seen": 1795986743.948817,
+    "ast_hash": "4fd6f11c7672e936f85858858e2bfbb1",
+    "semantic_hash": ""
+  },
+  "components/campaigns/AccountingOutreach2027.tsx": {
+    "mtime": 1795986168.8308425,
+    "seen": 1795986743.950491,
+    "ast_hash": "1b830baf82d1adb2b3ef72bcf6127a4c",
+    "semantic_hash": ""
+  },
+  "components/campaigns/outreach/ClientStories.tsx": {
+    "mtime": 1795986169.3515704,
+    "seen": 1795986743.950546,
+    "ast_hash": "5167409f30c25a50441ca84e13a1a571",
+    "semantic_hash": ""
+  },
+  "components/campaigns/outreach/ClientsWall.tsx": {
+    "mtime": 1795986169.1973584,
+    "seen": 1795986743.950547,
+    "ast_hash": "7cf57b0db116331cfb55f7df25d2e447",
+    "semantic_hash": ""
+  },
+  "components/campaigns/outreach/HeaderMenu.tsx": {
+    "mtime": 1795986169.0965314,
+    "seen": 1795986743.950548,
+    "ast_hash": "d2823114f1e41775b8b402b4d963c10d",
+    "semantic_hash": ""
+  },
+  "components/campaigns/outreach/OutreachAnalytics.tsx": {
+    "mtime": 1795986239.4527388,
+    "seen": 1795986743.950549,
+    "ast_hash": "c6a0d79b3b578784596a762d019c7830",
+    "semantic_hash": ""
+  },
+  "components/campaigns/outreach/OutreachForm.tsx": {
+    "mtime": 1795986239.3552203,
+    "seen": 1795986743.95055,
+    "ast_hash": "fe938a3d34b58d9eb0781a54d8c71815",
+    "semantic_hash": ""
+  },
+  "components/campaigns/outreach/VisitsPlayer.tsx": {
+    "mtime": 1795986640.1779099,
+    "seen": 1795986743.950551,
+    "ast_hash": "8cc2d5f290d975cfdb7dadbcaca1efaa",
+    "semantic_hash": ""
+  },
+  "lib/content/campaigns/accounting-outreach-2027.ts": {
+    "mtime": 1795986091.241416,
+    "seen": 1795986743.953887,
+    "ast_hash": "33ff7ad0c768d2e568685e4de3ab2e50",
+    "semantic_hash": ""
+  },
+  "lib/leads/accounting-outreach-2027.ts": {
+    "mtime": 1795986091.2486043,
+    "seen": 1795986743.956983,
+    "ast_hash": "9769ca42bdd40de8e7041a31c157a7ba",
+    "semantic_hash": ""
+  },
+  "docs/superpowers/specs/2026-11-29-accounting-outreach-landing-design.md": {
+    "mtime": 1795986740.8647213,
+    "seen": 1795986743.9593868,
+    "ast_hash": "85937a102c3519a8a055613b60f32bb6",
     "semantic_hash": ""
   }
 }

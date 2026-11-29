@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "components/campaigns/accounting-outreach-2027.css"
+        ],
+        "createdAt": "2026-11-29T21:13:06.019Z",
+        "reason": "False positive: the 3px borders on that minified line draw the .ao-vom-caret chevron glyph, not an accent on a rounded card; the stylesheet is the owner's approved design ported as is (2026-11-29)"
+      }
+    ]
+  }
+}
