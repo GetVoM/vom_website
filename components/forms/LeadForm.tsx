@@ -2,6 +2,7 @@
 
 import { startTransition, useActionState, useEffect, useId, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
 import { startedPostHog, withPostHog } from "@/lib/analytics/client";
+import { readStoredAttribution } from "@/lib/analytics/handoff";
 import { Turnstile } from "@/components/forms/Turnstile";
 import { track } from "@/lib/analytics/track";
 import type { Locale } from "@/lib/i18n/config";
@@ -130,8 +131,9 @@ export function LeadForm({ form, locale, copy, label, gtm, whatsappUrl, email, s
   const context = useMemo(() => {
     if (!location) return null;
     const url = new URL(location, "https://getvom.com");
+    const stored = readStoredAttribution();
     const attribution = attributionKeys.flatMap((key): [string, string][] => {
-      const value = url.searchParams.get(key);
+      const value = url.searchParams.get(key) ?? stored[key];
       return value ? [[key, value.slice(0, 200)]] : [];
     });
     return { path: url.pathname, attribution };

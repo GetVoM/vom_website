@@ -4,6 +4,7 @@ import { useId, useRef, useState } from "react";
 import Link from "next/link";
 import type { Dictionary } from "@/lib/i18n/dictionaries/types";
 import { Icon } from "@/components/ui/Icon";
+import { decorateAppSignupUrl, readStoredAttribution } from "@/lib/analytics/handoff";
 import { track } from "@/lib/analytics/track";
 
 interface Props {
@@ -29,8 +30,14 @@ export function ClosingCertificate({ t, signupHref, compareHref }: Props) {
             className="flex max-w-[520px] flex-col gap-3 sm:flex-row"
             onSubmit={(e) => {
               e.preventDefault();
-              track("signup_cta_clicked", { location: "certificate", locale: document.documentElement.lang });
-              window.location.href = signupHref;
+              track(
+                "signup_cta_clicked",
+                { location: "certificate", locale: document.documentElement.lang },
+                { transport: "sendBeacon" },
+              );
+              window.location.href = decorateAppSignupUrl(signupHref, readStoredAttribution(), {
+                entryLocation: "certificate",
+              });
             }}
           >
             <label htmlFor={`${id}-name`} className="sr-only">
