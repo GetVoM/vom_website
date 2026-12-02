@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { classifyLink } from "@/lib/analytics/classify";
+import { captureFirstTouchAttribution, decorateAppSignupUrl, readStoredAttribution } from "@/lib/analytics/handoff";
 import { trackNamed } from "@/lib/analytics/track";
 
 /** `data-track-plan="flex"` becomes `{ plan: "flex" }`; `data-track` and `data-track-section` are not properties. */
@@ -24,7 +25,7 @@ const textOf = (element: Element | null) =>
  * nearest `data-track-section`; without one, the enclosing `<section>`'s id or
  * first class ("faq", "sec-close-band"), so every page is covered unmarked.
  */
-function placeOf(element: Element): Record<string, string> {
+function placeOf(element: Element): { location?: string; locale: string } {
   const marked = element.closest<HTMLElement>("[data-track-section], section, header, footer");
   // `page-wrap` is the layout container, on many sections; the class after it names the section.
   const named = marked && [...marked.classList].find((name) => name !== "page-wrap");
@@ -49,6 +50,8 @@ function placeOf(element: Element): Record<string, string> {
  */
 export function Tracker() {
   useEffect(() => {
+    captureFirstTouchAttribution();
+
     const onClick = (event: MouseEvent) => {
       if (!(event.target instanceof Element)) return;
       const named = event.target.closest<HTMLElement>("[data-track]");
@@ -58,15 +61,30 @@ export function Tracker() {
       const base = { ...placeOf(source), label: textOf(link ?? source) };
       const extra = named ? trackProps(named) : link ? trackProps(link) : {};
 
-      if (named?.dataset.track) trackNamed(named.dataset.track, { ...base, ...extra });
-      if (!link) return;
-      const classified = classifyLink(link.getAttribute("href") ?? "", {
-        origin: window.location.origin,
-        download: link.hasAttribute("download"),
-      });
+      const classified = link
+        ? classifyLink(link.getAttribute("href") ?? "", {
+            origin: window.location.origin,
+            download: link.hasAttribute("download"),
+          })
+        : null;
+      const transport = classified ? ({ transport: "sendBeacon" } as const) : undefined;
+
+      if (named?.dataset.track) trackNamed(named.dataset.track, { ...base, ...extra }, transport);
+      if (!link || !classified) return;
+
+      if (classified.event === "signup_cta_clicked") {
+        const decorated = decorateAppSignupUrl(link.getAttribute("href") ?? link.href, readStoredAttribution(), {
+          plan: extra.plan,
+          entryLocation: base.location,
+        });
+        if (decorated !== link.href) {
+          link.href = decorated;
+        }
+      }
+
       // A link may be both: the pricing plan button is `pricing_plan_cta_clicked` and a sign-up click.
-      if (classified && classified.event !== named?.dataset.track) {
-        trackNamed(classified.event, { ...base, ...extra, ...classified.props });
+      if (classified.event !== named?.dataset.track) {
+        trackNamed(classified.event, { ...base, ...extra, ...classified.props }, transport);
       }
     };
 

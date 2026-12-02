@@ -1,4 +1,5 @@
 import { postHogStarted } from "@/lib/analytics/client";
+import { captureFirstTouchAttribution } from "@/lib/analytics/handoff";
 
 const token = process.env.NEXT_PUBLIC_POSTHOG_KEY;
 const host = process.env.NEXT_PUBLIC_POSTHOG_HOST;
@@ -13,6 +14,9 @@ if (token && host) {
       // `host` is the reverse proxy (n.getvom.com); links back to PostHog itself go to the app.
       ui_host: "https://us.posthog.com",
       defaults: "2026-08-30",
+      // Share the anonymous distinct_id across getvom.com, app.getvom.com, and {subdomain}.getvom.com.
+      persistence: "localStorage+cookie",
+      cross_subdomain_cookie: true,
       // The slim core and the extensions this site uses (lib/analytics/posthog.ts).
       __extensionClasses: posthogExtensions,
       capture_exceptions: true,
@@ -26,7 +30,12 @@ if (token && host) {
     posthog.register({
       environment: process.env.DEPLOYMENT_ENV,
       locale: document.documentElement.lang || "ar",
+      surface: "marketing_landing",
     });
+    const firstTouch = captureFirstTouchAttribution();
+    if (Object.keys(firstTouch).length > 0) {
+      posthog.register_once(firstTouch);
+    }
     postHogStarted(posthog);
   });
 } else if (process.env.NODE_ENV === "development") {

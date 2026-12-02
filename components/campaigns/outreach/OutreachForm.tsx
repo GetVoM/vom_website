@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
 import { Turnstile } from "@/components/forms/Turnstile";
 import { startedPostHog, withPostHog } from "@/lib/analytics/client";
+import { readStoredAttribution } from "@/lib/analytics/handoff";
 import { track } from "@/lib/analytics/track";
 import { ACCOUNTING_OUTREACH_FORM as FORM, activities, gtmLeadEvent } from "@/lib/leads/accounting-outreach-2027";
 import { attributionKeys } from "@/lib/leads/attribution";
@@ -78,8 +79,9 @@ export function OutreachForm({ copy, termsUrl }: { copy: Copy; termsUrl: string 
   const context = useMemo(() => {
     if (!location) return null;
     const url = new URL(location, "https://getvom.com");
+    const stored = readStoredAttribution();
     const attribution = attributionKeys.flatMap((key): [string, string][] => {
-      const value = url.searchParams.get(key);
+      const value = url.searchParams.get(key) ?? stored[key];
       return value ? [[key, value.slice(0, 200)]] : [];
     });
     return { path: url.pathname, attribution };
