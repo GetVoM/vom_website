@@ -35,11 +35,19 @@ const ARABIC_PATH = `/:path((?!en(?:/|$)|ar(?:/|$)|api(?:/|$)|admin(?:/|$)|${ADM
  *   edge.getvom.com, Google Ads conversions, the Meta pixel and Stape's scripts.
  *   The container's Custom JavaScript variables (the enhanced-conversion user
  *   data) run through eval, hence 'unsafe-eval'. Checked against the live
- *   container on 2026-11-12; a tag added in GTM later may need its origin here.
- *   Left blocked on purpose: the Meta template's helper script from the public
- *   npm CDNs (jsdelivr, unpkg) and the Meta pixel's calls to *.run.app and
- *   *.on.aws hosts, which would open the policy to any package or cloud app.
- *   The pixel's own PageView and Lead hits pass.
+ *   container on 2026-12-08; a tag added in GTM later may need its origin here.
+ *   Google Ads' remarketing hit goes to www.google.com and again to the
+ *   visitor's own Google domain: Saudi Arabia, the other Gulf states and Egypt
+ *   are named; elsewhere only the www.google.com copy passes.
+ * - Meta's Conversions API, which the container's Meta Pixel tags opt into
+ *   (allowed by the owner on 2026-12-08): the template's helper script
+ *   (meta-capi-param-builder-clientjs), allowed by its package path only, on
+ *   jsdelivr and on unpkg (the template's fallback), so no other package on
+ *   those CDNs can load; and the gateway Meta's pixel config names for pixel
+ *   789233412826896 (connect.facebook.net/signals/config/<id>, "openbridge"):
+ *   one run.app endpoint, named exactly, with conversionsapigateway.com (Meta's
+ *   domain) as its fallback. If Meta moves the pixel to another gateway, the
+ *   console will show the new host as blocked and it belongs here.
  */
 const GOOGLE_TAGS = "https://www.googletagmanager.com https://*.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net";
 const TAG_BEACONS = [
@@ -49,12 +57,20 @@ const TAG_BEACONS = [
   "https://www.google.com",
   "https://google.com",
   "https://www.google.com.sa",
+  "https://www.google.ae",
+  "https://www.google.com.kw",
+  "https://www.google.com.qa",
+  "https://www.google.com.bh",
+  "https://www.google.com.om",
+  "https://www.google.com.eg",
   "https://*.doubleclick.net",
   "https://www.googleadservices.com",
   "https://pagead2.googlesyndication.com",
   "https://www.facebook.com",
   "https://connect.facebook.net",
 ].join(" ");
+const META_PARAM_BUILDER = "https://cdn.jsdelivr.net/npm/meta-capi-param-builder-clientjs/ https://unpkg.com/meta-capi-param-builder-clientjs/";
+const META_CAPI_GATEWAY = "https://mpc-prod-28-1053047382554.us-central1.run.app https://*.conversionsapigateway.com";
 /**
  * PostHog goes through the reverse proxy at n.getvom.com, which serves both the
  * ingestion calls and the library's own scripts, so one origin covers both. On
@@ -75,11 +91,11 @@ const POSTHOG_CSP = (() => {
 })();
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://challenges.cloudflare.com ${GOOGLE_TAGS} https://connect.facebook.net https://stapecdn.com https://edge.getvom.com ${POSTHOG_CSP?.assets ?? ""}`,
+  `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://challenges.cloudflare.com ${GOOGLE_TAGS} https://connect.facebook.net ${META_PARAM_BUILDER} https://stapecdn.com https://edge.getvom.com ${POSTHOG_CSP?.assets ?? ""}`,
   "style-src 'self' 'unsafe-inline'",
   `img-src 'self' data: blob: ${process.env.MEDIA_BASE_URL || "https://media.getvom.com"} ${GOOGLE_TAGS} ${TAG_BEACONS}`,
   "font-src 'self'",
-  `connect-src 'self' https://*.supabase.co https://*.r2.cloudflarestorage.com https://challenges.cloudflare.com ${GOOGLE_TAGS} ${TAG_BEACONS} https://stapecdn.com ${POSTHOG_CSP?.ingestion ?? ""}`,
+  `connect-src 'self' https://*.supabase.co https://*.r2.cloudflarestorage.com https://challenges.cloudflare.com ${GOOGLE_TAGS} ${TAG_BEACONS} ${META_CAPI_GATEWAY} https://stapecdn.com ${POSTHOG_CSP?.ingestion ?? ""}`,
   "worker-src 'self' blob:",
   "frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com https://td.doubleclick.net https://www.googletagmanager.com https://edge.getvom.com",
   "frame-ancestors 'self'",
