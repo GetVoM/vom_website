@@ -372,10 +372,10 @@
     "semantic_hash": "f703f17dd8429dbbdce4959e0d332cb8"
   },
   "components/analytics/Tracker.tsx": {
-    "mtime": 1794923507.8092961,
-    "seen": 1795088369.3507562,
-    "ast_hash": "64a7b31135d92e6b3d546cf4ce560c9e",
-    "semantic_hash": "64a7b31135d92e6b3d546cf4ce560c9e"
+    "mtime": 1796754073.14118,
+    "seen": 1797261327.40088,
+    "ast_hash": "772937a5ff50c0026dcd26841e7bf52c",
+    "semantic_hash": ""
   },
   "components/blog/BlogIndex.tsx": {
     "mtime": 1794928287.6949613,
@@ -480,9 +480,9 @@
     "semantic_hash": ""
   },
   "components/forms/LeadForm.tsx": {
-    "mtime": 1795441218.2903347,
-    "seen": 1795442395.5988438,
-    "ast_hash": "232c4fb7fc819fe6d32b99750e7b3855",
+    "mtime": 1796754073.142575,
+    "seen": 1797261327.401516,
+    "ast_hash": "43613a54474a6a3e3b2964cc1762e27f",
     "semantic_hash": ""
   },
   "components/forms/Turnstile.tsx": {
@@ -510,9 +510,9 @@
     "semantic_hash": ""
   },
   "components/home/ClosingCertificate.tsx": {
-    "mtime": 1795440412.6552541,
-    "seen": 1795442395.5989451,
-    "ast_hash": "b0feab732acffd6458ff6caa7436a30a",
+    "mtime": 1796754073.1445305,
+    "seen": 1797261327.4016168,
+    "ast_hash": "3b17804d979f92ff9378a9b611430679",
     "semantic_hash": ""
   },
   "components/home/DocumentStack.tsx": {
@@ -876,9 +876,9 @@
     "semantic_hash": ""
   },
   "instrumentation-client.ts": {
-    "mtime": 1795441190.4888272,
-    "seen": 1795442395.60029,
-    "ast_hash": "38faeed0f312287f350b78a272ddf53c",
+    "mtime": 1796754073.1945486,
+    "seen": 1797261327.403179,
+    "ast_hash": "5dd900812abcc0e92e9f5e8b1e942d23",
     "semantic_hash": ""
   },
   "instrumentation.ts": {
@@ -936,9 +936,9 @@
     "semantic_hash": ""
   },
   "lib/analytics/track.ts": {
-    "mtime": 1795441200.7966115,
-    "seen": 1795442395.600466,
-    "ast_hash": "b038d50bdd1825819892b17e062794e7",
+    "mtime": 1796754073.196682,
+    "seen": 1797261327.403454,
+    "ast_hash": "9455cf2a049ec23db06532aa5ba03298",
     "semantic_hash": ""
   },
   "lib/content/accounting-guide/copy.ts": {
@@ -1398,9 +1398,9 @@
     "semantic_hash": "c838bc1148bcf0d9fccf55779c7d3e06"
   },
   "next.config.ts": {
-    "mtime": 1796753838.9639175,
-    "seen": 1796753972.7509708,
-    "ast_hash": "0956db46655fa78f357159cedb171236",
+    "mtime": 1797261233.1640952,
+    "seen": 1797261327.405647,
+    "ast_hash": "5524cdf85b5db20df8b5764ce5bc28f7",
     "semantic_hash": ""
   },
   "package.json": {
@@ -1752,9 +1752,9 @@
     "semantic_hash": "5f5c854ae8918e180d055cfa9e11984e"
   },
   "docs/architecture.md": {
-    "mtime": 1796753844.056368,
-    "seen": 1796753972.752488,
-    "ast_hash": "2b6157872d05576a0a25d06f81cf5442",
+    "mtime": 1797261233.1650102,
+    "seen": 1797261327.407006,
+    "ast_hash": "7c732a40db4fb7f421cd5f2ae0f399f9",
     "semantic_hash": ""
   },
   "docs/content/campaigns/digital-ads-2023-text-changes.md": {
@@ -2004,9 +2004,9 @@
     "semantic_hash": ""
   },
   "components/campaigns/outreach/OutreachForm.tsx": {
-    "mtime": 1795986239.3552203,
-    "seen": 1795986743.95055,
-    "ast_hash": "fe938a3d34b58d9eb0781a54d8c71815",
+    "mtime": 1796754073.1418266,
+    "seen": 1797261327.401205,
+    "ast_hash": "7ec54c3364f5ef4966b8eb7a2bfaf9de",
     "semantic_hash": ""
   },
   "components/campaigns/outreach/VisitsPlayer.tsx": {
@@ -2031,6 +2031,18 @@
     "mtime": 1795986740.8647213,
     "seen": 1795986743.9593868,
     "ast_hash": "85937a102c3519a8a055613b60f32bb6",
+    "semantic_hash": ""
+  },
+  "lib/analytics/handoff.test.ts": {
+    "mtime": 1796754073.195039,
+    "seen": 1797261327.403403,
+    "ast_hash": "28380dfff375e807a5c4e2b5e79be905",
+    "semantic_hash": ""
+  },
+  "lib/analytics/handoff.ts": {
+    "mtime": 1796754073.195492,
+    "seen": 1797261327.403404,
+    "ast_hash": "a5d0621a0f52bdf1ecf33cd908fe46cc",
     "semantic_hash": ""
   }
 }

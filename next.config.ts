@@ -48,6 +48,12 @@ const ARABIC_PATH = `/:path((?!en(?:/|$)|ar(?:/|$)|api(?:/|$)|admin(?:/|$)|${ADM
  *   one run.app endpoint, named exactly, with conversionsapigateway.com (Meta's
  *   domain) as its fallback. If Meta moves the pixel to another gateway, the
  *   console will show the new host as blocked and it belongs here.
+ * - The Snapchat pixel, a tag in the same container (checked in a browser on
+ *   2026-12-14): the library comes from sc-static.net, then loads the pixel's
+ *   settings as a script from tr.snapchat.com, opens a hidden cookie-matching
+ *   frame there, and sends events to tr.snapchat.com and tr6.snapchat.com (its
+ *   IPv6 endpoint). With only some of these allowed the pixel half works: without
+ *   the settings script it falls back to defaults after five seconds.
  */
 const GOOGLE_TAGS = "https://www.googletagmanager.com https://*.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net";
 const TAG_BEACONS = [
@@ -71,6 +77,9 @@ const TAG_BEACONS = [
 ].join(" ");
 const META_PARAM_BUILDER = "https://cdn.jsdelivr.net/npm/meta-capi-param-builder-clientjs/ https://unpkg.com/meta-capi-param-builder-clientjs/";
 const META_CAPI_GATEWAY = "https://mpc-prod-28-1053047382554.us-central1.run.app https://*.conversionsapigateway.com";
+const SNAP_LIBRARY = "https://sc-static.net";
+const SNAP_TRACKING = "https://tr.snapchat.com";
+const SNAP_TRACKING_IPV6 = "https://tr6.snapchat.com";
 /**
  * PostHog goes through the reverse proxy at n.getvom.com, which serves both the
  * ingestion calls and the library's own scripts, so one origin covers both. On
@@ -91,13 +100,13 @@ const POSTHOG_CSP = (() => {
 })();
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://challenges.cloudflare.com ${GOOGLE_TAGS} https://connect.facebook.net ${META_PARAM_BUILDER} https://stapecdn.com https://edge.getvom.com ${POSTHOG_CSP?.assets ?? ""}`,
+  `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://challenges.cloudflare.com ${GOOGLE_TAGS} https://connect.facebook.net ${META_PARAM_BUILDER} ${SNAP_LIBRARY} ${SNAP_TRACKING} https://stapecdn.com https://edge.getvom.com ${POSTHOG_CSP?.assets ?? ""}`,
   "style-src 'self' 'unsafe-inline'",
-  `img-src 'self' data: blob: ${process.env.MEDIA_BASE_URL || "https://media.getvom.com"} ${GOOGLE_TAGS} ${TAG_BEACONS}`,
+  `img-src 'self' data: blob: ${process.env.MEDIA_BASE_URL || "https://media.getvom.com"} ${GOOGLE_TAGS} ${TAG_BEACONS} ${SNAP_TRACKING}`,
   "font-src 'self'",
-  `connect-src 'self' https://*.supabase.co https://*.r2.cloudflarestorage.com https://challenges.cloudflare.com ${GOOGLE_TAGS} ${TAG_BEACONS} ${META_CAPI_GATEWAY} https://stapecdn.com ${POSTHOG_CSP?.ingestion ?? ""}`,
+  `connect-src 'self' https://*.supabase.co https://*.r2.cloudflarestorage.com https://challenges.cloudflare.com ${GOOGLE_TAGS} ${TAG_BEACONS} ${META_CAPI_GATEWAY} ${SNAP_TRACKING} ${SNAP_TRACKING_IPV6} https://stapecdn.com ${POSTHOG_CSP?.ingestion ?? ""}`,
   "worker-src 'self' blob:",
-  "frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com https://td.doubleclick.net https://www.googletagmanager.com https://edge.getvom.com",
+  `frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com https://td.doubleclick.net https://www.googletagmanager.com https://edge.getvom.com ${SNAP_TRACKING}`,
   "frame-ancestors 'self'",
   "base-uri 'self'",
   "form-action 'self'",
