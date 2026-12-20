@@ -9,6 +9,7 @@ import { articleJsonLd, breadcrumbJsonLd } from "@/lib/seo/jsonld";
 import { buildMetadata, fallbackImage } from "@/lib/seo/metadata";
 import { site } from "@/lib/seo/site";
 import { ReadTracker } from "@/components/analytics/ReadTracker";
+import { ViewCounter } from "@/components/analytics/ViewCounter";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumb } from "@/components/site/Breadcrumb";
 import { ButtonLink } from "@/components/ui/Button";
@@ -72,7 +73,7 @@ export function BlogClose({ locale }: { locale: Locale }) {
  * names the writer and the accountant who reviewed it; related entries and the
  * trial close the page.
  */
-export async function PostPage({ post }: { post: Post }) {
+export async function PostPage({ post, countViews = true }: { post: Post; /** False for the admin's preview, which must not add a view. */ countViews?: boolean }) {
   const locale = post.lang;
   const t = getDictionary(locale);
   const c = blogCopy(locale);
@@ -98,6 +99,7 @@ export async function PostPage({ post }: { post: Post }) {
   return (
     <article className="blg" data-sections={post.sections.length > 0 || undefined}>
       <ReadTracker body=".blg-body" contentType={post.type} locale={locale} />
+      {countViews && <ViewCounter postId={post.id} />}
       <JsonLd
         data={articleJsonLd({
           locale,

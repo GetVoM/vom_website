@@ -16,7 +16,7 @@ export default async function PostsPage({ searchParams }: { searchParams: Promis
   const { q = "", status = "", category = "", type = "", page = "1" } = await searchParams;
   const from = (Math.max(1, Number(page) || 1) - 1) * PAGE;
 
-  const columns = "id, title, path, type, lang, status, published_at, updated_at, primary_category:categories!posts_primary_category_id_fkey(name)";
+  const columns = "id, title, path, type, lang, status, published_at, updated_at, primary_category:categories!posts_primary_category_id_fkey(name), post_views(total)";
   let query = supabase.from("posts").select(category ? `${columns}, post_categories!inner(category_id)` : columns, { count: "exact" });
   if (q) query = query.ilike("title", `%${q.replace(/[%_\\]/g, "\\$&")}%`);
   if (status === "draft" || status === "published") query = query.eq("status", status);
@@ -27,7 +27,7 @@ export default async function PostsPage({ searchParams }: { searchParams: Promis
       .order("updated_at", { ascending: false })
       .range(from, from + PAGE - 1)
       .overrideTypes<
-        { id: string; title: string; path: string; type: string; lang: string; status: string; published_at: string | null; updated_at: string; primary_category: { name: string } | null }[],
+        { id: string; title: string; path: string; type: string; lang: string; status: string; published_at: string | null; updated_at: string; primary_category: { name: string } | null; post_views: { total: number } | null }[],
         { merge: false }
       >(),
     supabase.from("categories").select("id, name").order("name"),
@@ -105,6 +105,7 @@ export default async function PostsPage({ searchParams }: { searchParams: Promis
               <th scope="col">الحالة</th>
               <th scope="col">تاريخ النشر</th>
               <th scope="col">آخر تعديل</th>
+              <th scope="col">المشاهدات</th>
             </tr>
           </thead>
           <tbody>
@@ -131,11 +132,12 @@ export default async function PostsPage({ searchParams }: { searchParams: Promis
                 </td>
                 <td className="num">{day(post.published_at)}</td>
                 <td className="num">{day(post.updated_at)}</td>
+                <td className="num">{post.status === "published" ? (post.post_views?.total ?? 0).toLocaleString("en") : "—"}</td>
               </tr>
             ))}
             {data.length === 0 && (
               <tr>
-                <td colSpan={5} className="adm-muted">
+                <td colSpan={6} className="adm-muted">
                   لا توجد مقالات بهذه الشروط
                 </td>
               </tr>

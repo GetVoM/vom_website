@@ -2,6 +2,7 @@ import "server-only";
 import { cache } from "react";
 import { redirect } from "next/navigation";
 import { serverSupabase } from "@/lib/supabase/server";
+import { safeNext } from "./next";
 import { adminHref } from "./path";
 
 /**
@@ -21,10 +22,15 @@ const currentAdmin = cache(async () => {
   return data ? { supabase, userId } : null;
 });
 
-/** For admin pages: sends anyone who is not an admin to the login page. */
-export async function requireAdmin() {
+/**
+ * For admin pages: sends anyone who is not an admin to the login page. Pass the
+ * page's own address as `next` and the login brings them back to it (only an
+ * address inside the admin is followed; see safeNext).
+ */
+export async function requireAdmin(next?: string) {
   const admin = await currentAdmin();
-  if (!admin) redirect(adminHref("login/?denied=1"));
+  const back = safeNext(next);
+  if (!admin) redirect(adminHref(`login/?${back ? `next=${encodeURIComponent(back)}&` : ""}denied=1`));
   return admin;
 }
 

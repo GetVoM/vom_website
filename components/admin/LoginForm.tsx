@@ -3,10 +3,12 @@
 import { useActionState } from "react";
 import { signIn } from "@/app/(admin)/admin/actions";
 
-export function LoginForm() {
+/** `next` is an address inside the admin to go to after signing in (already checked on the server). */
+export function LoginForm({ next = "" }: { next?: string }) {
   const [state, action, pending] = useActionState(signIn, null);
   return (
     <form action={action} className="adm-form">
+      <input type="hidden" name="next" value={next} />
       <label className="adm-field">
         <span>البريد الإلكتروني</span>
         <input name="email" type="email" autoComplete="username" required dir="ltr" />

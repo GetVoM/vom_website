@@ -61,7 +61,7 @@ export default async function PreviewPage({ params }: { params: Promise<{ id: st
         معاينة آخر نسخة محفوظة ({data.status === "published" ? "منشور" : "مسودة"}).{" "}
         <Link href={adminHref(`posts/${data.id}/`)}>العودة إلى التحرير</Link>
       </p>
-      <PostPage post={post} />
+      <PostPage post={post} countViews={false} />
     </div>
   );
 }

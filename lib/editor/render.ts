@@ -1,7 +1,7 @@
 import "server-only";
 import { generateHTML } from "@tiptap/html/server";
 import type { JSONContent } from "@tiptap/core";
-import { postExtensions } from "./extensions";
+import { postExtensions } from "./extensions.ts";
 
 const MEDIA_URL = (process.env.MEDIA_BASE_URL || "https://media.getvom.com").replace(/\/$/, "");
 

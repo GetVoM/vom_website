@@ -198,6 +198,32 @@ export type Database = {
           },
         ]
       }
+      post_views: {
+        Row: {
+          post_id: string
+          seen: string
+          total: number
+        }
+        Insert: {
+          post_id: string
+          seen?: string
+          total?: number
+        }
+        Update: {
+          post_id?: string
+          seen?: string
+          total?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "post_views_post_id_fkey"
+            columns: ["post_id"]
+            isOneToOne: true
+            referencedRelation: "posts"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       posts: {
         Row: {
           alternate_post_id: string | null
@@ -319,7 +345,10 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      record_view: {
+        Args: { p_post: string; p_visitor: string }
+        Returns: number
+      }
     }
     Enums: {
       [_ in never]: never
