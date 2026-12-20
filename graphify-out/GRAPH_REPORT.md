@@ -1,7 +1,7 @@
-# Graph Report - vom-website  (2026-12-14)
+# Graph Report - vom-website  (2026-12-20)
 
 ## Corpus Check
-- 338 files · ~321,187 words
+- 338 files · ~321,286 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 9 file(s) not represented in the graph (top: .css 3, (none) 2, .csv 2)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a07a3f96`
+- Built from commit: `a2192724`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -866,7 +866,7 @@ Nodes (3): AppleGlyph(), StoreBadge(), StoreBadges()
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `next` connect `next` to `localePath`, `Header.tsx`, `Icon`, `react`, `images/index.ts`, `[lang]/layout.tsx`, `IntegrationPage.tsx`, `CompareTable.tsx`, `sectors/index.ts`, `FeaturesPage.tsx`, `site.ts`, `GuidePage.tsx`, `PayResult.tsx`, `Locale`, `isLocale`, `package.json`, `Image`, `news/page.tsx`, `leads.ts`, `routes.ts`, `robots.ts`, `optimize-images.mjs`, `templates/page.tsx`, `LeadForm.tsx`, `withPostHog`, `Footer.tsx`, `BlogIndex.tsx`, `next.config.ts`, `TermsPage.tsx`, `PostEditor.tsx`, `jsonld.ts`, `proxy.ts`, `(admin)/layout.tsx`, `ToolPage.tsx`, `AboutPage.tsx`, `campaigns/accounting-outreach-2027.ts`, `vom-pay-failure/page.tsx`, `dictionaries/types.ts`, `config.ts`, `[...slug]/page.tsx`, `PostPage.tsx`, `NotFound.tsx`?**
-  _High betweenness centrality (0.172) - this node is a cross-community bridge._
+  _High betweenness centrality (0.173) - this node is a cross-community bridge._
 - **What connects `@mdx-js/loader`, `@mdx-js/react`, `@next/third-parties` to the rest of the system?**
   _26 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `calculators.tsx` be split into smaller, more focused modules?**
@@ -876,7 +876,7 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `Icon` be split into smaller, more focused modules?**
   _Cohesion score 0.09853249475890985 - nodes in this community are weakly interconnected._
 - **Why does `react` connect `react` to `localePath`, `calculators.tsx`, `Header.tsx`, `Icon`, `images/index.ts`, `[lang]/layout.tsx`, `FeaturesPage.tsx`, `site.ts`, `GuidePage.tsx`, `PayResult.tsx`, `package.json`, `Image`, `LeadForm.tsx`, `withPostHog`, `StoreBadges.tsx`, `handoff.ts`, `TestimonialsSlider.tsx`, `TermsPage.tsx`, `PostEditor.tsx`, `jsonld.ts`, `next`, `(admin)/layout.tsx`, `ToolPage.tsx`, `AboutPage.tsx`, `dictionaries/types.ts`, `config.ts`, `PostPage.tsx`, `Integrations.tsx`?**
-  _High betweenness centrality (0.101) - this node is a cross-community bridge._
+  _High betweenness centrality (0.103) - this node is a cross-community bridge._
 
 ### Low-confidence Hints
 _AMBIGUOUS edges — the extractor was unsure. Verify before acting on these._

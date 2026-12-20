@@ -8758,7 +8758,7 @@
       "file_type": "code",
       "norm_label": "localuploads()",
       "source_file": "next.config.ts",
-      "source_location": "L194"
+      "source_location": "L202"
     },
     {
       "id": "lib_images_files_candidate",
@@ -22945,7 +22945,7 @@
       "file_type": "code",
       "norm_label": "csp",
       "source_file": "next.config.ts",
-      "source_location": "L101"
+      "source_location": "L109"
     },
     {
       "id": "next_config_media_url",
@@ -22956,7 +22956,7 @@
       "file_type": "code",
       "norm_label": "media_url",
       "source_file": "next.config.ts",
-      "source_location": "L191"
+      "source_location": "L199"
     },
     {
       "id": "next_config_mediaredirects",
@@ -22967,7 +22967,7 @@
       "file_type": "code",
       "norm_label": "mediaredirects",
       "source_file": "next.config.ts",
-      "source_location": "L210"
+      "source_location": "L218"
     },
     {
       "id": "next_config_nextconfig",
@@ -22978,7 +22978,7 @@
       "file_type": "code",
       "norm_label": "nextconfig",
       "source_file": "next.config.ts",
-      "source_location": "L239"
+      "source_location": "L247"
     },
     {
       "id": "next_config_posthog_csp",
@@ -22989,7 +22989,7 @@
       "file_type": "code",
       "norm_label": "posthog_csp",
       "source_file": "next.config.ts",
-      "source_location": "L89"
+      "source_location": "L97"
     },
     {
       "id": "next_config_postlinkredirects",
@@ -23000,7 +23000,7 @@
       "file_type": "code",
       "norm_label": "postlinkredirects",
       "source_file": "next.config.ts",
-      "source_location": "L171"
+      "source_location": "L179"
     },
     {
       "id": "next_config_retiredpaths",
@@ -23011,7 +23011,7 @@
       "file_type": "code",
       "norm_label": "retiredpaths",
       "source_file": "next.config.ts",
-      "source_location": "L229"
+      "source_location": "L237"
     },
     {
       "id": "next_config_sector_slugs",
@@ -23022,7 +23022,7 @@
       "file_type": "code",
       "norm_label": "sector_slugs",
       "source_file": "next.config.ts",
-      "source_location": "L138"
+      "source_location": "L146"
     },
     {
       "id": "next_config_sectorredirects",
@@ -23033,7 +23033,7 @@
       "file_type": "code",
       "norm_label": "sectorredirects",
       "source_file": "next.config.ts",
-      "source_location": "L156"
+      "source_location": "L164"
     },
     {
       "id": "next_config_securityheaders",
@@ -23044,7 +23044,7 @@
       "file_type": "code",
       "norm_label": "securityheaders",
       "source_file": "next.config.ts",
-      "source_location": "L116"
+      "source_location": "L124"
     },
     {
       "id": "next_config_servedhere",
@@ -23055,7 +23055,7 @@
       "file_type": "code",
       "norm_label": "servedhere",
       "source_file": "next.config.ts",
-      "source_location": "L205"
+      "source_location": "L213"
     },
     {
       "id": "next_config_tag_beacons",
@@ -23066,7 +23066,7 @@
       "file_type": "code",
       "norm_label": "tag_beacons",
       "source_file": "next.config.ts",
-      "source_location": "L59"
+      "source_location": "L65"
     },
     {
       "id": "next_config_uploads_dir",
@@ -23077,7 +23077,7 @@
       "file_type": "code",
       "norm_label": "uploads_dir",
       "source_file": "next.config.ts",
-      "source_location": "L192"
+      "source_location": "L200"
     },
     {
       "id": "next_config_withmdx",
@@ -23088,7 +23088,7 @@
       "file_type": "code",
       "norm_label": "withmdx",
       "source_file": "next.config.ts",
-      "source_location": "L458"
+      "source_location": "L466"
     },
     {
       "id": "ref_next_mdx",
@@ -95710,7 +95710,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "next.config.ts",
-      "source_location": "L101",
+      "source_location": "L109",
       "weight": 1.0
     },
     {
@@ -95721,7 +95721,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "next.config.ts",
-      "source_location": "L116",
+      "source_location": "L124",
       "weight": 1.0
     },
     {
@@ -95732,7 +95732,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "next.config.ts",
-      "source_location": "L138",
+      "source_location": "L146",
       "weight": 1.0
     },
     {
@@ -95743,7 +95743,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "next.config.ts",
-      "source_location": "L156",
+      "source_location": "L164",
       "weight": 1.0
     },
     {
@@ -95754,7 +95754,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "next.config.ts",
-      "source_location": "L171",
+      "source_location": "L179",
       "weight": 1.0
     },
     {
@@ -95765,29 +95765,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "next.config.ts",
-      "source_location": "L191",
-      "weight": 1.0
-    },
-    {
-      "source": "next_config",
-      "target": "next_config_uploads_dir",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "next.config.ts",
-      "source_location": "L192",
-      "weight": 1.0
-    },
-    {
-      "source": "next_config",
-      "target": "next_config_localuploads",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "next.config.ts",
-      "source_location": "L194",
+      "source_location": "L199",
       "weight": 1.0
     },
     {
@@ -95803,13 +95781,35 @@
     },
     {
       "source": "next_config",
+      "target": "next_config_uploads_dir",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "next.config.ts",
+      "source_location": "L200",
+      "weight": 1.0
+    },
+    {
+      "source": "next_config",
+      "target": "next_config_localuploads",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "next.config.ts",
+      "source_location": "L202",
+      "weight": 1.0
+    },
+    {
+      "source": "next_config",
       "target": "next_config_servedhere",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "next.config.ts",
-      "source_location": "L205",
+      "source_location": "L213",
       "weight": 1.0
     },
     {
@@ -95820,7 +95820,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "next.config.ts",
-      "source_location": "L210",
+      "source_location": "L218",
       "weight": 1.0
     },
     {
@@ -95831,7 +95831,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "next.config.ts",
-      "source_location": "L229",
+      "source_location": "L237",
       "weight": 1.0
     },
     {
@@ -95842,7 +95842,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "next.config.ts",
-      "source_location": "L239",
+      "source_location": "L247",
       "weight": 1.0
     },
     {
@@ -95853,7 +95853,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "next.config.ts",
-      "source_location": "L458",
+      "source_location": "L466",
       "weight": 1.0
     },
     {
@@ -95864,7 +95864,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "next.config.ts",
-      "source_location": "L59",
+      "source_location": "L65",
       "weight": 1.0
     },
     {
@@ -95875,7 +95875,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "next.config.ts",
-      "source_location": "L89",
+      "source_location": "L97",
       "weight": 1.0
     },
     {
@@ -103530,5 +103530,5 @@
       "source_file": "content/tools/discount.lead.mdx"
     }
   ],
-  "built_at_commit": "a07a3f962d99f50716166b61347a57d8892fe7f3"
+  "built_at_commit": "a2192724e6580c72f981b7a1b9b1f41292c4a3b8"
 }

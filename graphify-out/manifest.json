@@ -1398,9 +1398,9 @@
     "semantic_hash": "c838bc1148bcf0d9fccf55779c7d3e06"
   },
   "next.config.ts": {
-    "mtime": 1797261233.1640952,
-    "seen": 1797261327.405647,
-    "ast_hash": "5524cdf85b5db20df8b5764ce5bc28f7",
+    "mtime": 1797765267.302896,
+    "seen": 1797765361.587369,
+    "ast_hash": "cd6f57235990b559912a87cad46577ac",
     "semantic_hash": ""
   },
   "package.json": {
@@ -1752,9 +1752,9 @@
     "semantic_hash": "5f5c854ae8918e180d055cfa9e11984e"
   },
   "docs/architecture.md": {
-    "mtime": 1797261233.1650102,
-    "seen": 1797261327.407006,
-    "ast_hash": "7c732a40db4fb7f421cd5f2ae0f399f9",
+    "mtime": 1797765267.365915,
+    "seen": 1797765361.588612,
+    "ast_hash": "9b5302759a9a202115bab4a40503ae2f",
     "semantic_hash": ""
   },
   "docs/content/campaigns/digital-ads-2023-text-changes.md": {

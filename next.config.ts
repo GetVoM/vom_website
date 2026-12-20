@@ -54,6 +54,12 @@ const ARABIC_PATH = `/:path((?!en(?:/|$)|ar(?:/|$)|api(?:/|$)|admin(?:/|$)|${ADM
  *   frame there, and sends events to tr.snapchat.com and tr6.snapchat.com (its
  *   IPv6 endpoint). With only some of these allowed the pixel half works: without
  *   the settings script it falls back to defaults after five seconds.
+ * - The TikTok pixel (DCHB0ORC77U8HJIRUL30), a tag in the same container
+ *   (checked in a browser on 2026-12-20): the library and its follow-up scripts
+ *   (main, identify, cookie switches) come from analytics.tiktok.com, events go
+ *   there by beacon or fetch (api/v2/pixel, api/v2/pixel/act) with an image hit
+ *   as the fallback, and the pixel asks analytics-ipv6.tiktokw.us for the
+ *   visitor's IPv6 address to match on.
  */
 const GOOGLE_TAGS = "https://www.googletagmanager.com https://*.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net";
 const TAG_BEACONS = [
@@ -80,6 +86,8 @@ const META_CAPI_GATEWAY = "https://mpc-prod-28-1053047382554.us-central1.run.app
 const SNAP_LIBRARY = "https://sc-static.net";
 const SNAP_TRACKING = "https://tr.snapchat.com";
 const SNAP_TRACKING_IPV6 = "https://tr6.snapchat.com";
+const TIKTOK_PIXEL = "https://analytics.tiktok.com";
+const TIKTOK_PIXEL_IPV6 = "https://analytics-ipv6.tiktokw.us";
 /**
  * PostHog goes through the reverse proxy at n.getvom.com, which serves both the
  * ingestion calls and the library's own scripts, so one origin covers both. On
@@ -100,11 +108,11 @@ const POSTHOG_CSP = (() => {
 })();
 const csp = [
   "default-src 'self'",
-  `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://challenges.cloudflare.com ${GOOGLE_TAGS} https://connect.facebook.net ${META_PARAM_BUILDER} ${SNAP_LIBRARY} ${SNAP_TRACKING} https://stapecdn.com https://edge.getvom.com ${POSTHOG_CSP?.assets ?? ""}`,
+  `script-src 'self' 'unsafe-inline' 'unsafe-eval' https://challenges.cloudflare.com ${GOOGLE_TAGS} https://connect.facebook.net ${META_PARAM_BUILDER} ${SNAP_LIBRARY} ${SNAP_TRACKING} ${TIKTOK_PIXEL} https://stapecdn.com https://edge.getvom.com ${POSTHOG_CSP?.assets ?? ""}`,
   "style-src 'self' 'unsafe-inline'",
-  `img-src 'self' data: blob: ${process.env.MEDIA_BASE_URL || "https://media.getvom.com"} ${GOOGLE_TAGS} ${TAG_BEACONS} ${SNAP_TRACKING}`,
+  `img-src 'self' data: blob: ${process.env.MEDIA_BASE_URL || "https://media.getvom.com"} ${GOOGLE_TAGS} ${TAG_BEACONS} ${SNAP_TRACKING} ${TIKTOK_PIXEL}`,
   "font-src 'self'",
-  `connect-src 'self' https://*.supabase.co https://*.r2.cloudflarestorage.com https://challenges.cloudflare.com ${GOOGLE_TAGS} ${TAG_BEACONS} ${META_CAPI_GATEWAY} ${SNAP_TRACKING} ${SNAP_TRACKING_IPV6} https://stapecdn.com ${POSTHOG_CSP?.ingestion ?? ""}`,
+  `connect-src 'self' https://*.supabase.co https://*.r2.cloudflarestorage.com https://challenges.cloudflare.com ${GOOGLE_TAGS} ${TAG_BEACONS} ${META_CAPI_GATEWAY} ${SNAP_TRACKING} ${SNAP_TRACKING_IPV6} ${TIKTOK_PIXEL} ${TIKTOK_PIXEL_IPV6} https://stapecdn.com ${POSTHOG_CSP?.ingestion ?? ""}`,
   "worker-src 'self' blob:",
   `frame-src https://challenges.cloudflare.com https://www.youtube-nocookie.com https://td.doubleclick.net https://www.googletagmanager.com https://edge.getvom.com ${SNAP_TRACKING}`,
   "frame-ancestors 'self'",
