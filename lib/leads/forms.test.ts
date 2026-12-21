@@ -98,8 +98,15 @@ test("the 2027 outreach form needs a name, a Saudi mobile, a kind of business an
   assert.deepEqual(outreachIssues({ name: "سارة", phone: "0412345678", payload: { sector: "مطاعم ومقاهي", consent: "yes" } }), ["phone"]);
 });
 
-test("the 2027 outreach form keeps a company name and drops an email it never asks for", () => {
+test("the 2027 outreach form keeps a company name and an email when given", () => {
   const result = outreach.safeParse({ name: "سارة", phone: "0512345678", company: "مقهى سارة", email: "sara@example.com", payload: { sector: "مطاعم ومقاهي", consent: "yes" } });
   assert.ok(result.success);
-  assert.deepEqual(result.data, { name: "سارة", phone: "0512345678", company: "مقهى سارة", payload: { sector: "مطاعم ومقاهي", consent: "yes" } });
+  assert.deepEqual(result.data, { name: "سارة", phone: "0512345678", email: "sara@example.com", company: "مقهى سارة", payload: { sector: "مطاعم ومقاهي", consent: "yes" } });
+});
+
+test("the 2027 outreach form's email is optional, but a typed one must look like an email", () => {
+  const lead = { name: "سارة", phone: "0512345678", payload: { sector: "مطاعم ومقاهي", consent: "yes" } };
+  assert.ok(outreach.safeParse(lead).success);
+  assert.deepEqual(outreachIssues({ ...lead, email: "sara@" }), ["email"]);
+  assert.deepEqual(outreachIssues({ ...lead, email: "sara" }), ["email"]);
 });

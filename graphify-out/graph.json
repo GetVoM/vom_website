@@ -1630,7 +1630,7 @@
       "file_type": "code",
       "norm_label": "sharedfield",
       "source_file": "lib/leads/forms.ts",
-      "source_location": "L98"
+      "source_location": "L99"
     },
     {
       "id": "app_sitemap_sitemappage",
@@ -1682,7 +1682,7 @@
       "file_type": "code",
       "norm_label": "leadfields",
       "source_file": "lib/leads/forms.ts",
-      "source_location": "L100"
+      "source_location": "L101"
     },
     {
       "id": "lib_leads_record_leadcontext",
@@ -1799,7 +1799,7 @@
       "file_type": "code",
       "norm_label": "leadform",
       "source_file": "lib/leads/forms.ts",
-      "source_location": "L94"
+      "source_location": "L95"
     },
     {
       "id": "lib_leads_forms_leadformdefinition",
@@ -3657,7 +3657,7 @@
       "file_type": "code",
       "norm_label": "nochange()",
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L40"
+      "source_location": "L44"
     },
     {
       "id": "components_campaigns_outreach_outreachform_outreachform",
@@ -3669,7 +3669,7 @@
       "file_type": "code",
       "norm_label": "outreachform()",
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L63"
+      "source_location": "L67"
     },
     {
       "id": "components_campaigns_outreach_outreachform_readlocation",
@@ -3681,7 +3681,7 @@
       "file_type": "code",
       "norm_label": "readlocation()",
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L41"
+      "source_location": "L45"
     },
     {
       "id": "components_forms_turnstile_turnstile",
@@ -7833,7 +7833,7 @@
       "file_type": "code",
       "norm_label": "isleadform()",
       "source_file": "lib/leads/forms.ts",
-      "source_location": "L96"
+      "source_location": "L97"
     },
     {
       "id": "scripts_invoice_templates_assets_copydownload",
@@ -12795,7 +12795,7 @@
       "file_type": "code",
       "norm_label": "about",
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L34"
+      "source_location": "L36"
     },
     {
       "id": "components_campaigns_outreach_outreachform_fields",
@@ -12806,7 +12806,7 @@
       "file_type": "code",
       "norm_label": "fields",
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L38"
+      "source_location": "L40"
     },
     {
       "id": "components_forms_turnstile",
@@ -38342,6 +38342,18 @@
     },
     {
       "source": "components_campaigns_outreach_outreachform_outreachform",
+      "target": "lib_analytics_client_withposthog",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "components/campaigns/outreach/OutreachForm.tsx",
+      "source_location": "L102",
+      "weight": 1.0
+    },
+    {
+      "source": "components_campaigns_outreach_outreachform_outreachform",
       "target": "lib_analytics_track_track",
       "relation": "calls",
       "_origin": "ast",
@@ -38349,7 +38361,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L132",
+      "source_location": "L136",
       "weight": 1.0
     },
     {
@@ -38361,7 +38373,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L144",
+      "source_location": "L148",
       "weight": 1.0
     },
     {
@@ -38373,7 +38385,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L164",
+      "source_location": "L169",
       "weight": 1.0
     },
     {
@@ -38385,7 +38397,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L172",
+      "source_location": "L177",
       "weight": 1.0
     },
     {
@@ -38397,7 +38409,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L288",
+      "source_location": "L300",
       "weight": 1.0
     },
     {
@@ -38409,19 +38421,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L82",
-      "weight": 1.0
-    },
-    {
-      "source": "components_campaigns_outreach_outreachform_outreachform",
-      "target": "lib_analytics_client_withposthog",
-      "relation": "calls",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "call",
-      "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L98",
+      "source_location": "L86",
       "weight": 1.0
     },
     {
@@ -84909,7 +84909,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L34",
+      "source_location": "L36",
       "weight": 1.0
     },
     {
@@ -84920,7 +84920,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L38",
+      "source_location": "L40",
       "weight": 1.0
     },
     {
@@ -84931,7 +84931,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L40",
+      "source_location": "L44",
       "weight": 1.0
     },
     {
@@ -84942,7 +84942,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L41",
+      "source_location": "L45",
       "weight": 1.0
     },
     {
@@ -84953,7 +84953,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L63",
+      "source_location": "L67",
       "weight": 1.0
     },
     {
@@ -100540,7 +100540,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/leads/forms.ts",
-      "source_location": "L100",
+      "source_location": "L101",
       "weight": 1.0
     },
     {
@@ -100595,7 +100595,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/leads/forms.ts",
-      "source_location": "L94",
+      "source_location": "L95",
       "weight": 1.0
     },
     {
@@ -100606,7 +100606,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/leads/forms.ts",
-      "source_location": "L96",
+      "source_location": "L97",
       "weight": 1.0
     },
     {
@@ -100617,7 +100617,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/leads/forms.ts",
-      "source_location": "L98",
+      "source_location": "L99",
       "weight": 1.0
     },
     {
@@ -106839,7 +106839,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L78",
+      "source_location": "L82",
       "weight": 1.0
     },
     {
@@ -106851,7 +106851,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "components/campaigns/outreach/OutreachForm.tsx",
-      "source_location": "L78",
+      "source_location": "L82",
       "weight": 1.0
     },
     {
@@ -110355,5 +110355,5 @@
       "source_file": "content/tools/discount.lead.mdx"
     }
   ],
-  "built_at_commit": "94c5e804dd8067367d03ea8c6bbbf8ab37ce03f3"
+  "built_at_commit": "1d50999c78fab140c8a97d545779d56104247ba0"
 }

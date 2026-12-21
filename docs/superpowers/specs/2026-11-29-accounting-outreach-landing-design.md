@@ -25,7 +25,7 @@ A paid-campaign page for marketing only. Its one job is the demo request form; t
 - Page: `components/campaigns/AccountingOutreach2027.tsx` (server) with client parts in `components/campaigns/outreach/`: the phone menu, the logo wall's pause link, the quotes browser, the visits video, the form, and the view tracker.
 - Copy: `lib/content/campaigns/accounting-outreach-2027.ts`. Styles: `components/campaigns/accounting-outreach-2027.css`.
 - Images: the design's own files in `public/campaigns/2027-accounting-outreach/`, through `pnpm optimize:images`. The header and footer logo is the site's SVG lockup (the same artwork as the design's raster). Type is the site's IBM Plex (the design names the same face).
-- Form: `2027-accounting-outreach` in `lib/leads/forms.ts`. Name, Saudi mobile and kind of business required; company optional; consent required and saved with the lead. Saved through `submitLead` to the `leads` table and shown in the admin. Turnstile is kept (invisible unless it has doubts); the design's hidden "Website" field is kept as a trap.
+- Form: `2027-accounting-outreach` in `lib/leads/forms.ts`. Name, Saudi mobile and kind of business required; company optional; email optional (added by the owner on 2026-12-21, under the company field, saved in the `email` column; leads before that date have none); consent required and saved with the lead. Saved through `submitLead` to the `leads` table and shown in the admin. Turnstile is kept (invisible unless it has doubts); the design's hidden "Website" field is kept as a trap.
 - Video: the 43-second summary chains one stretch from each of three interviews. It talks to the YouTube no-cookie player frame directly, so no youtube.com script loads and the CSP is unchanged.
 
 ## Events
@@ -42,7 +42,7 @@ Catalogue: `lib/analytics/events.ts`.
 | `lead_form_submit_clicked` | submit pressed |
 | `lead_form_validation_failed` | with the failing fields |
 | `lead_form_submit_failed` | with the reason |
-| `lead_form_submitted` | lead saved; the visitor is identified by mobile, with name, company and sector as person properties |
+| `lead_form_submitted` | lead saved; the visitor is identified by mobile, with name, email, company and sector as person properties |
 | `lead_form_abandoned` | left with the form started and not sent: fields filled, seconds |
 | `lead_form_reset_clicked`, `lead_form_terms_clicked` | "send another"; the terms link |
 | `lead_recorded`, `lead_rejected` | server side, with UTM, click ids and sector |

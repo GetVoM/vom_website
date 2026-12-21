@@ -22,11 +22,13 @@ interface Copy {
   company: string;
   optional: string;
   companyPlaceholder: string;
+  email: string;
+  emailPlaceholder: string;
   consent: string;
   terms: string;
   submit: string;
   sending: string;
-  errors: { fields: string; consent: string; failed: string };
+  errors: { fields: string; email: string; consent: string; failed: string };
   success: { heading: string; body: string; another: string };
 }
 
@@ -35,16 +37,18 @@ const about = { form: FORM, locale } as const;
 /** How long a submit waits for the Turnstile token before posting anyway (the server then says why). */
 const TOKEN_WAIT = 10_000;
 /** The fields whose filling is counted, by name; what is typed in them never leaves the form except as the lead itself. */
-const FIELDS = ["name", "phone", "sector", "company"] as const;
+const FIELDS = ["name", "phone", "sector", "company", "email"] as const;
+/** The browser's check of a typed email, as on the site's other lead forms; the server checks it again. */
+const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 /** The page's address never changes while the form is open; on the server there is none. */
 const noChange = () => () => {};
 const readLocation = () => `${window.location.pathname}${window.location.search}`;
 
 /**
  * The campaign page's demo request form, as the owner's design draws it: full
- * name, Saudi mobile and kind of business are required, the company name is
- * optional, and the visitor must agree to the terms and to being contacted. One
- * message under the fields says what is wrong. It posts through `submitLead` to
+ * name, Saudi mobile and kind of business are required, the company name and
+ * the email (owner, 2026-12-21) are optional, and the visitor must agree to the
+ * terms and to being contacted. One message under the fields says what is wrong. It posts through `submitLead` to
  * the leads table as `2027-accounting-outreach`, with the campaign tags from the
  * page's address. Once saved, the form gives way to a thank-you note, Google Tag
  * Manager hears `generate_lead`, and "send another" brings the form back.
@@ -143,9 +147,10 @@ export function OutreachForm({ copy, termsUrl }: { copy: Copy; termsUrl: string 
 
     const mobile = normaliseSaudiMobile(value("phone"));
     const wrong = [...(value("name").length < 2 ? ["name"] : []), ...(mobile ? [] : ["phone"]), ...(value("sector") ? [] : ["sector"])];
-    if (wrong.length > 0) {
-      track("lead_form_validation_failed", { ...about, fields: wrong });
-      return setError(copy.errors.fields);
+    const badEmail = Boolean(value("email")) && !EMAIL.test(value("email"));
+    if (wrong.length > 0 || badEmail) {
+      track("lead_form_validation_failed", { ...about, fields: [...wrong, ...(badEmail ? ["email"] : [])] });
+      return setError(wrong.length > 0 ? copy.errors.fields : copy.errors.email);
     }
     if (data.get("consent") !== "yes") {
       track("lead_form_validation_failed", { ...about, fields: ["consent"] });
@@ -177,7 +182,7 @@ export function OutreachForm({ copy, termsUrl }: { copy: Copy; termsUrl: string 
           withPostHog((client) =>
             client.identify(
               mobile,
-              { name: value("name"), phone: mobile, company: value("company") || undefined, business_sector: value("sector") },
+              { name: value("name"), phone: mobile, email: value("email") || undefined, company: value("company") || undefined, business_sector: value("sector") },
               { first_lead_form: FORM, first_lead_page: value("page_path") || undefined },
             ),
           );
@@ -188,7 +193,8 @@ export function OutreachForm({ copy, termsUrl }: { copy: Copy; termsUrl: string 
         setSent(true);
       } else {
         track("lead_form_submit_failed", { ...about, reason: result.reason ?? "unknown" });
-        setError(result.message || copy.errors.failed);
+        // The server's email check is stricter than the browser's: say which field it was.
+        setError(result.reason === "invalid" && result.fields?.includes("email") ? copy.errors.email : result.message || copy.errors.failed);
       }
     } catch {
       track("lead_form_submit_failed", { ...about, reason: "network" });
@@ -267,6 +273,12 @@ export function OutreachForm({ copy, termsUrl }: { copy: Copy; termsUrl: string 
             {copy.company} <span>{copy.optional}</span>
           </label>
           <input id="company" name="company" type="text" maxLength={120} autoComplete="organization" placeholder={copy.companyPlaceholder} onBlur={(event) => complete("company", event.target.value)} />
+        </div>
+        <div className="ao-field">
+          <label htmlFor="email">
+            {copy.email} <span>{copy.optional}</span>
+          </label>
+          <input id="email" name="email" type="email" inputMode="email" autoComplete="email" maxLength={320} placeholder={copy.emailPlaceholder} onBlur={(event) => complete("email", event.target.value)} />
         </div>
         <div className="ao-honeypot" aria-hidden="true">
           <label htmlFor="website">Website</label>

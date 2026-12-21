@@ -75,19 +75,20 @@ export const leadForms = {
   },
   /**
    * The 2027 accounting outreach campaign page (owner, 2026-11-29): name, mobile
-   * and kind of business are required, the company name is optional, and the
-   * lead must have agreed to the terms and to being contacted; that agreement is
-   * saved with it.
+   * and kind of business are required, the company name and (owner, 2026-12-21)
+   * the email are optional, and the lead must have agreed to the terms and to
+   * being contacted; that agreement is saved with it.
    */
   [ACCOUNTING_OUTREACH_FORM]: {
     schema: z.object({
       name: text(200).min(2),
       phone: saudiMobile,
+      email: z.email().max(320).optional(),
       company: text(200).optional(),
       payload: z.object({ sector: z.enum(activities), consent: z.literal("yes") }),
     }),
     payloadFields: { sector: "نوع النشاط", consent: "الموافقة" },
-    unused: ["email", "message"],
+    unused: ["message"],
   },
 } satisfies Record<string, LeadFormDefinition>;
 
